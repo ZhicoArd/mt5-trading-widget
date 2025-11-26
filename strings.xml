@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MT5 Widget</string>
+    <string name="widget_description">Monitor your MT5 trading account in real-time</string>
+</resources>
